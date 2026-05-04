@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+dist/
+build/
+*.log
+logs/
+trained_models/*.pkl
+data-pipeline/datasets/*.csv
+*.egg-info/
+.venv/
+venv/

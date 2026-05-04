@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-free: #22c55e;
+  --color-light: #84cc16;
+  --color-moderate: #f59e0b;
+  --color-heavy: #ef4444;
+  --color-standstill: #7f1d1d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #020617;
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1e293b; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+
+.leaflet-container { background: #0f172a !important; }
+.leaflet-tile { filter: brightness(0.7) saturate(0.6) hue-rotate(200deg); }
+
+.congestion-free     { color: var(--color-free); }
+.congestion-light    { color: var(--color-light); }
+.congestion-moderate { color: var(--color-moderate); }
+.congestion-heavy    { color: var(--color-heavy); }
+.congestion-standstill { color: #991b1b; }
+
+.glass {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.stat-card {
+  @apply glass rounded-xl p-4 transition-all duration-200 hover:border-blue-500/30;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.3); }
+}
+.live-dot { animation: pulse-dot 1.5s infinite; }
